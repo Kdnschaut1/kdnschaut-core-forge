@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.kdnschaut.kdnschaut_core_forge.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "kdnschaut_core_forge.refmap.json",
+  "mixins": [
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
